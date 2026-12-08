@@ -43,5 +43,7 @@
  "src": "Code source",
  "also": "Fichiers Silhouette .studio3 ? Convertisseur studio3",
  "also2": "Fichiers Brother ScanNCut .fcm ? Convertisseur FCM",
- "warn_damaged": "Certains objets de ce fichier sont abîmés et ont été ignorés ({n}). Le reste est converti."
+ "warn_damaged": "Certains objets de ce fichier sont abîmés et ont été ignorés ({n}). Le reste est converti.",
+ "also_slt": "Écrire au stylo Cricut, Silhouette ou graver au laser ? Générateur de police simple trait",
+ "also_slt_href": "fr/"
 }

@@ -43,5 +43,7 @@
  "src": "Código fuente",
  "also": "¿Archivos Silhouette .studio3? Conversor studio3",
  "also2": "¿Archivos Brother ScanNCut .fcm? Conversor FCM",
- "warn_damaged": "Algunos objetos de este archivo están dañados y se omitieron ({n}). El resto se ha convertido."
+ "warn_damaged": "Algunos objetos de este archivo están dañados y se omitieron ({n}). El resto se ha convertido.",
+ "also_slt": "¿Escribir con Cricut, Silhouette o láser? Generador de fuentes de una sola línea",
+ "also_slt_href": "es/"
 }

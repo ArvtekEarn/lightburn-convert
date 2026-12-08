@@ -43,5 +43,7 @@
  "src": "Quellcode",
  "also": "Silhouette-.studio3-Dateien? studio3-Konverter",
  "also2": "Brother-ScanNCut-.fcm-Dateien? FCM-Konverter",
- "warn_damaged": "Einige Objekte in dieser Datei sind beschädigt und wurden weggelassen ({n}). Der Rest ist umgewandelt."
+ "warn_damaged": "Einige Objekte in dieser Datei sind beschädigt und wurden weggelassen ({n}). Der Rest ist umgewandelt.",
+ "also_slt": "Schreiben mit Cricut, Silhouette oder Laser? Generator für einlinige Schrift",
+ "also_slt_href": "de/"
 }

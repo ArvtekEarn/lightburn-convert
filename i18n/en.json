@@ -43,5 +43,7 @@
  "src": "Source code",
  "also": "Silhouette .studio3 files? studio3 converter",
  "also2": "Brother ScanNCut .fcm files? FCM converter",
- "warn_damaged": "Some objects in this file are damaged and were left out ({n}). The rest is converted."
+ "warn_damaged": "Some objects in this file are damaged and were left out ({n}). The rest is converted.",
+ "also_slt": "Writing on a Cricut, Silhouette or laser? Single line font generator",
+ "also_slt_href": ""
 }

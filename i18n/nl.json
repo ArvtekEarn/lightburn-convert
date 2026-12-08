@@ -43,5 +43,7 @@
  "src": "Broncode",
  "also": "Silhouette .studio3-bestanden? studio3-converter",
  "also2": "Brother ScanNCut .fcm-bestanden? FCM-converter",
- "warn_damaged": "Sommige objecten in dit bestand zijn beschadigd en weggelaten ({n}). De rest is omgezet."
+ "warn_damaged": "Sommige objecten in dit bestand zijn beschadigd en weggelaten ({n}). De rest is omgezet.",
+ "also_slt": "Schrijven met Cricut, Silhouette of laser? Enkellijns lettertype generator",
+ "also_slt_href": "nl/"
 }
