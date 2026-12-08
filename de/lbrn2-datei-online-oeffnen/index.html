@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>.lbrn2-Datei online öffnen – LightBurn-Viewer, kostenlos, ohne Installation</title>
+<meta name="description" content="LightBurn-Datei (.lbrn2, .lbrn) im Browser ansehen, ohne LightBurn: Motiv, Größe, Ebenen und die gespeicherte Vorschau. Kostenlos, nichts wird hochgeladen.">
+<link rel="canonical" href="https://arvtekearn.github.io/lightburn-convert/de/lbrn2-datei-online-oeffnen/">
+<link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/lightburn-convert/open-lbrn2-file-online/">
+<link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/lightburn-convert/fr/ouvrir-fichier-lbrn2-en-ligne/">
+<link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/lightburn-convert/de/lbrn2-datei-online-oeffnen/">
+<link rel="alternate" hreflang="it" href="https://arvtekearn.github.io/lightburn-convert/it/aprire-file-lbrn2-online/">
+<link rel="alternate" hreflang="nl" href="https://arvtekearn.github.io/lightburn-convert/nl/lbrn2-bestand-online-openen/">
+<link rel="alternate" hreflang="es" href="https://arvtekearn.github.io/lightburn-convert/es/abrir-archivo-lbrn2-online/">
+<link rel="alternate" hreflang="pt" href="https://arvtekearn.github.io/lightburn-convert/pt/abrir-arquivo-lbrn2-online/">
+<link rel="alternate" hreflang="x-default" href="https://arvtekearn.github.io/lightburn-convert/open-lbrn2-file-online/">
+<style>
+  :root { --fg:#1d1d1f; --bg:#fff; --mute:#666; --line:#ddd; --acc:#c0392b; --ok:#1e8449; --warn:#b9770e; --card:#f7f7f8; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#eee; --bg:#151517; --mute:#aaa; --line:#333; --acc:#ff6b5b; --card:#1f1f22; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color:var(--fg); background:var(--bg); }
+  main { max-width: 820px; margin: 0 auto; padding: 20px 18px 60px; }
+  header { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+  header nav a { margin-left: 8px; color: var(--mute); text-decoration: none; font-size: .9rem; }
+  header nav a[aria-current] { color: var(--fg); font-weight: 600; }
+  h1 { font-size: 1.6rem; line-height:1.25; margin: 18px 0 6px; }
+  h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+  p.lead { color: var(--mute); margin-top: 0; }
+  #drop { border: 2px dashed var(--line); border-radius: 14px; padding: 28px 18px; text-align: center; margin: 18px 0 8px; }
+  #drop.over { border-color: var(--acc); }
+  .btn { display:inline-block; background: var(--acc); color:#fff; border:0; border-radius: 10px; padding: 9px 15px; cursor:pointer; margin: 4px; font: inherit; text-decoration:none; }
+  .btn.alt { background: transparent; color: var(--acc); border: 1px solid var(--acc); }
+  .small { font-size: .9rem; color: var(--mute); }
+  .file { border:1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 12px 0; background: var(--card); }
+  .file h3 { margin: 0 0 4px; font-size: 1rem; word-break: break-all; }
+  .pv { display:flex; gap: 10px; flex-wrap: wrap; margin: 8px 0; }
+  .pv figure { margin:0; flex: 1 1 240px; }
+  .pv figcaption { font-size: .8rem; color: var(--mute); }
+  .pv svg, .pv img { width: 100%; height: 240px; object-fit: contain; background:#fff; border:1px solid var(--line); border-radius: 8px; }
+  .err { color: var(--acc); } .warn { color: var(--warn); }
+  details { border-top: 1px solid var(--line); padding: 10px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  a.brand { color: inherit; text-decoration: none; }
+  nav.guides { line-height: 1.9; }
+  nav.guides a { color: var(--mute); }
+  footer { margin-top: 40px; font-size: .85rem; color: var(--mute); }
+  .chip { white-space:nowrap; } .chip.off { opacity:.45; text-decoration: line-through; } .chip i { display:inline-block; width:.8em; height:.8em; border-radius:2px; margin-right:3px; vertical-align:-1px; }
+  #bar { display:none; align-items:center; gap: 10px; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a class="brand" href="../../de/"><strong>LightBurn → SVG · DXF</strong></a>
+    <nav><a href="../../open-lbrn2-file-online/" hreflang="en">EN</a> <a href="../../fr/ouvrir-fichier-lbrn2-en-ligne/" hreflang="fr">FR</a> <a href="../../de/lbrn2-datei-online-oeffnen/" aria-current="page" hreflang="de">DE</a> <a href="../../nl/lbrn2-bestand-online-openen/" hreflang="nl">NL</a> <a href="../../es/abrir-archivo-lbrn2-online/" hreflang="es">ES</a> <a href="../../it/aprire-file-lbrn2-online/" hreflang="it">IT</a> <a href="../../pt/abrir-arquivo-lbrn2-online/" hreflang="pt">PT</a></nav>
+  </header>
+  <h1>.lbrn2-Datei ohne LightBurn öffnen</h1>
+  <p class="lead">Sie wollen nur sehen, was in einer .lbrn2- oder .lbrn-Datei steckt, bevor Sie LightBurn kaufen, oder auf einem Computer ohne LightBurn? Hier hineinziehen: Sie sehen das Motiv in Originalgröße, die Ebenen in ihren LightBurn-Farben und die von LightBurn gespeicherte Vorschau.</p>
+  <div id="drop">
+    <p><strong>.lbrn- oder .lbrn2-Dateien hierher ziehen</strong></p>
+    <p class="small">oder</p>
+    <label class="btn">Dateien auswählen<input id="pick" type="file" accept=".lbrn,.lbrn2" multiple hidden></label>
+  </div>
+  <p class="small"><label><input type="checkbox" id="black"> alle Linien schwarz</label> &nbsp; <label><input type="checkbox" id="hidden"> ausgeblendete Ebenen mitnehmen</label></p>
+  <div id="bar"><button id="all" class="btn">Alle herunterladen (ZIP)</button></div>
+  <div id="files"></div>
+  <h2>So geht’s</h2>
+  <ol><li>Die Datei in das Feld oben ziehen (Windows, Mac, Linux, Chromebook und Tablets).</li><li>Größe in Millimetern und Ebenen unter dem Dateinamen ablesen.</li><li>Um das Motiv woanders zu nutzen: als SVG, DXF, PDF, PNG oder JPG herunterladen.</li></ol>
+  <h2>Fragen</h2>
+  <details><summary>Was ist eine .lbrn2-Datei?</summary><p>Das Projektformat von LightBurn, der Software zum Lasergravieren. .lbrn2 ist das aktuelle Format, .lbrn das ältere. Viele kostenlose und gekaufte Laservorlagen werden so geteilt. Andere Programme (xTool Creative Space, Glowforge, Cricut, LaserGRBL) können sie nicht öffnen.</p></details>
+  <details><summary>Werden meine Dateien hochgeladen?</summary><p>Nein. Die Umwandlung läuft im Browser mit JavaScript. Einmal geladen, funktioniert die Seite auch offline.</p></details>
+  <details><summary>Was wird umgewandelt?</summary><p>Alle Formen: Linien, Kurven, Rechtecke (auch abgerundet), Kreise und Ellipsen, Vielecke, Gruppen, als Umriss gespeicherter Text und Gravurbilder (SVG/PNG). Originalgröße und -position in Millimetern, eine Ebene und Farbe pro LightBurn-Ebene. Nicht umgewandelt: Lasereinstellungen (Geschwindigkeit, Leistung, Durchgänge); Text ohne gespeicherte Umrisse bleibt einfacher Text.</p></details>
+  <details><summary>SVG oder DXF?</summary><p>SVG behält die genauen Kurven und die Bilder: für xTool Creative Space, Glowforge, Cricut, Inkscape oder Illustrator. DXF nutzt feine Polylinien (0,01 mm), eine DXF-Ebene pro LightBurn-Ebene: für CAD, CNC und Laserprogramme, die DXF bevorzugen. Beide in Millimetern.</p></details>
+  <details><summary>Stimmt die Größe?</summary><p>Ja: SVG, DXF und PDF sind in Millimetern, in der im Projekt gespeicherten Größe. Fragt ein Programm nach, Millimeter wählen (DXF) oder die Größe aus der Datei übernehmen (SVG). PNG und JPG haben 300 dpi.</p></details>
+  <details><summary>Darf ich gekaufte Vorlagen umwandeln?</summary><p>Für den eigenen Gebrauch hängt das von der Lizenz der Vorlage ab: manche Shops verbieten andere Formate. Viele Designer verkaufen die SVG auch direkt.</p></details>
+  <footer><nav class="guides" aria-label="Anleitungen"><strong>Anleitungen:</strong> <a href="../../de/">LightBurn-Konverter (alle Formate)</a> · <a href="../../de/lbrn2-in-dxf-umwandeln/">.lbrn2 in DXF umwandeln</a> · <a href="../../de/lbrn-in-pdf-umwandeln/">LightBurn-Datei in PDF umwandeln</a> · <a href="../../de/lbrn2-in-png-jpg-umwandeln/">.lbrn2 in PNG oder JPG umwandeln</a> · <a href="../../de/lightburn-datei-in-xtool-glowforge-oeffnen/">LightBurn-Datei in xTool, Glowforge oder Cricut</a> · <a href="../../de/lbrn2-datei-online-oeffnen/" aria-current="page">.lbrn2-Datei ohne LightBurn öffnen</a></nav><p><a href="https://arvtekearn.github.io/studio3-convert/de/">Silhouette-.studio3-Dateien? studio3-Konverter</a> · <a href="https://arvtekearn.github.io/fcm-convert/de/">Brother-ScanNCut-.fcm-Dateien? FCM-Konverter</a> · <a href="https://arvtekearn.github.io/single-line-text/de/">Schreiben mit Cricut, Silhouette oder Laser? Generator für einlinige Schrift</a></p><p>Kostenlos und Open Source. Nicht verbunden mit LightBurn Software. LightBurn ist deren Marke. <a href="https://github.com/ArvtekEarn/lightburn-convert">Quellcode</a></p></footer>
+</main>
+<script>window.T = {"lang": "de", "path": "de/lbrn2-datei-online-oeffnen/", "title": ".lbrn2-Datei online öffnen – LightBurn-Viewer, kostenlos, ohne Installation", "desc": "LightBurn-Datei (.lbrn2, .lbrn) im Browser ansehen, ohne LightBurn: Motiv, Größe, Ebenen und die gespeicherte Vorschau. Kostenlos, nichts wird hochgeladen.", "h1": ".lbrn2-Datei ohne LightBurn öffnen", "lead": "Sie wollen nur sehen, was in einer .lbrn2- oder .lbrn-Datei steckt, bevor Sie LightBurn kaufen, oder auf einem Computer ohne LightBurn? Hier hineinziehen: Sie sehen das Motiv in Originalgröße, die Ebenen in ihren LightBurn-Farben und die von LightBurn gespeicherte Vorschau.", "drop": ".lbrn- oder .lbrn2-Dateien hierher ziehen", "pick": "Dateien auswählen", "or": "oder", "opt_black": "alle Linien schwarz", "opt_hidden": "ausgeblendete Ebenen mitnehmen", "all": "Alle herunterladen (ZIP)", "shapes": "Formen", "layers": "Ebenen", "err_bad": "Diese Datei lässt sich nicht lesen. Ist es wirklich ein LightBurn-Projekt (.lbrn oder .lbrn2)? Vielleicht ist sie beschädigt oder unvollständig.", "none": "In dieser Datei gibt es nichts zu zeichnen.", "preview_saved": "Von LightBurn gespeicherte Vorschau", "preview_ours": "Umgewandelt", "warn_text": "Ein Text wurde ohne Buchstabenumrisse gespeichert (Schrift: {fonts}). Er steht im SVG und PNG als Text und braucht diese Schrift auf Ihrem Computer; im DXF und PDF fehlt er. In LightBurn behebt „In Pfad umwandeln“ das dauerhaft.", "warn_images": "Gravurbilder sind im SVG, PNG und JPG an ihrer Stelle und in ihrer Größe; DXF und PDF enthalten nur die Vektorlinien.", "warn_image_missing": "Ein Bild in dieser Datei hat keine Bilddaten (LightBurn hat nur einen Verweis gespeichert): es wird weggelassen.", "warn_unknown": "Einige Objekte einer unbekannten Art wurden weggelassen.", "warn_hidden": "Ausgeblendete Ebenen weggelassen: {layers}. Mit „ausgeblendete Ebenen mitnehmen“ sind sie dabei.", "how_h": "So geht’s", "how_1": "Eine oder mehrere .lbrn- oder .lbrn2-Dateien hierher ziehen (oder „Dateien auswählen“ klicken).", "how_2": "Vorschau mit der von LightBurn gespeicherten vergleichen: die farbigen Linien sind das Ergebnis, eine Farbe pro LightBurn-Ebene.", "how_3": "SVG herunterladen für xTool Creative Space, Glowforge, Cricut Design Space, Inkscape oder Illustrator; DXF für CAD, CNC und andere Lasersoftware; PDF zum Drucken; PNG (transparent) oder JPG mit 300 dpi als Bild.", "faq_h": "Fragen", "q1": "Was ist eine .lbrn2-Datei?", "a1": "Das Projektformat von LightBurn, der Software zum Lasergravieren. .lbrn2 ist das aktuelle Format, .lbrn das ältere. Viele kostenlose und gekaufte Laservorlagen werden so geteilt. Andere Programme (xTool Creative Space, Glowforge, Cricut, LaserGRBL) können sie nicht öffnen.", "q2": "Werden meine Dateien hochgeladen?", "a2": "Nein. Die Umwandlung läuft im Browser mit JavaScript. Einmal geladen, funktioniert die Seite auch offline.", "q3": "Was wird umgewandelt?", "a3": "Alle Formen: Linien, Kurven, Rechtecke (auch abgerundet), Kreise und Ellipsen, Vielecke, Gruppen, als Umriss gespeicherter Text und Gravurbilder (SVG/PNG). Originalgröße und -position in Millimetern, eine Ebene und Farbe pro LightBurn-Ebene. Nicht umgewandelt: Lasereinstellungen (Geschwindigkeit, Leistung, Durchgänge); Text ohne gespeicherte Umrisse bleibt einfacher Text.", "q4": "SVG oder DXF?", "a4": "SVG behält die genauen Kurven und die Bilder: für xTool Creative Space, Glowforge, Cricut, Inkscape oder Illustrator. DXF nutzt feine Polylinien (0,01 mm), eine DXF-Ebene pro LightBurn-Ebene: für CAD, CNC und Laserprogramme, die DXF bevorzugen. Beide in Millimetern.", "q5": "Stimmt die Größe?", "a5": "Ja: SVG, DXF und PDF sind in Millimetern, in der im Projekt gespeicherten Größe. Fragt ein Programm nach, Millimeter wählen (DXF) oder die Größe aus der Datei übernehmen (SVG). PNG und JPG haben 300 dpi.", "q6": "Darf ich gekaufte Vorlagen umwandeln?", "a6": "Für den eigenen Gebrauch hängt das von der Lizenz der Vorlage ab: manche Shops verbieten andere Formate. Viele Designer verkaufen die SVG auch direkt.", "foot": "Kostenlos und Open Source. Nicht verbunden mit LightBurn Software. LightBurn ist deren Marke.", "src": "Quellcode", "also": "Silhouette-.studio3-Dateien? studio3-Konverter", "also2": "Brother-ScanNCut-.fcm-Dateien? FCM-Konverter", "warn_damaged": "Einige Objekte in dieser Datei sind beschädigt und wurden weggelassen ({n}). Der Rest ist umgewandelt.", "also_slt": "Schreiben mit Cricut, Silhouette oder Laser? Generator für einlinige Schrift", "also_slt_href": "de/", "home_path": "de/"};</script>
+<script type="module" src="../../app.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": ".lbrn2-Datei ohne LightBurn öffnen", "url": "https://arvtekearn.github.io/lightburn-convert/de/lbrn2-datei-online-oeffnen/", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "inLanguage": "de", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "description": "LightBurn-Datei (.lbrn2, .lbrn) im Browser ansehen, ohne LightBurn: Motiv, Größe, Ebenen und die gespeicherte Vorschau. Kostenlos, nichts wird hochgeladen."}</script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Converter LBRN / LBRN2 para SVG – abrir arquivo LightBurn online, grátis (SVG, DXF, PDF, PNG)</title>
+<meta name="description" content="Converta arquivos LightBurn .lbrn e .lbrn2 para SVG, DXF, PDF, PNG ou JPG sem o LightBurn. Camadas e cores mantidas, tamanho real em mm. Grátis, nada é enviado.">
+<link rel="canonical" href="https://arvtekearn.github.io/lightburn-convert/pt/">
+<link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/lightburn-convert/">
+<link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/lightburn-convert/fr/">
+<link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/lightburn-convert/de/">
+<link rel="alternate" hreflang="nl" href="https://arvtekearn.github.io/lightburn-convert/nl/">
+<link rel="alternate" hreflang="es" href="https://arvtekearn.github.io/lightburn-convert/es/">
+<link rel="alternate" hreflang="it" href="https://arvtekearn.github.io/lightburn-convert/it/">
+<link rel="alternate" hreflang="pt" href="https://arvtekearn.github.io/lightburn-convert/pt/">
+<link rel="alternate" hreflang="x-default" href="https://arvtekearn.github.io/lightburn-convert/">
+<style>
+  :root { --fg:#1d1d1f; --bg:#fff; --mute:#666; --line:#ddd; --acc:#c0392b; --ok:#1e8449; --warn:#b9770e; --card:#f7f7f8; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#eee; --bg:#151517; --mute:#aaa; --line:#333; --acc:#ff6b5b; --card:#1f1f22; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color:var(--fg); background:var(--bg); }
+  main { max-width: 820px; margin: 0 auto; padding: 20px 18px 60px; }
+  header { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+  header nav a { margin-left: 8px; color: var(--mute); text-decoration: none; font-size: .9rem; }
+  header nav a[aria-current] { color: var(--fg); font-weight: 600; }
+  h1 { font-size: 1.6rem; line-height:1.25; margin: 18px 0 6px; }
+  h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+  p.lead { color: var(--mute); margin-top: 0; }
+  #drop { border: 2px dashed var(--line); border-radius: 14px; padding: 28px 18px; text-align: center; margin: 18px 0 8px; }
+  #drop.over { border-color: var(--acc); }
+  .btn { display:inline-block; background: var(--acc); color:#fff; border:0; border-radius: 10px; padding: 9px 15px; cursor:pointer; margin: 4px; font: inherit; text-decoration:none; }
+  .btn.alt { background: transparent; color: var(--acc); border: 1px solid var(--acc); }
+  .small { font-size: .9rem; color: var(--mute); }
+  .file { border:1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 12px 0; background: var(--card); }
+  .file h3 { margin: 0 0 4px; font-size: 1rem; word-break: break-all; }
+  .pv { display:flex; gap: 10px; flex-wrap: wrap; margin: 8px 0; }
+  .pv figure { margin:0; flex: 1 1 240px; }
+  .pv figcaption { font-size: .8rem; color: var(--mute); }
+  .pv svg, .pv img { width: 100%; height: 240px; object-fit: contain; background:#fff; border:1px solid var(--line); border-radius: 8px; }
+  .err { color: var(--acc); } .warn { color: var(--warn); }
+  details { border-top: 1px solid var(--line); padding: 10px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  a.brand { color: inherit; text-decoration: none; }
+  nav.guides { line-height: 1.9; }
+  nav.guides a { color: var(--mute); }
+  footer { margin-top: 40px; font-size: .85rem; color: var(--mute); }
+  .chip { white-space:nowrap; } .chip.off { opacity:.45; text-decoration: line-through; } .chip i { display:inline-block; width:.8em; height:.8em; border-radius:2px; margin-right:3px; vertical-align:-1px; }
+  #bar { display:none; align-items:center; gap: 10px; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a class="brand" href="../pt/"><strong>LightBurn → SVG · DXF</strong></a>
+    <nav><a href="../" hreflang="en">EN</a> <a href="../fr/" hreflang="fr">FR</a> <a href="../de/" hreflang="de">DE</a> <a href="../nl/" hreflang="nl">NL</a> <a href="../es/" hreflang="es">ES</a> <a href="../it/" hreflang="it">IT</a> <a href="../pt/" aria-current="page" hreflang="pt">PT</a></nav>
+  </header>
+  <h1>Arquivo LightBurn .lbrn / .lbrn2 para SVG, DXF, PDF e PNG</h1>
+  <p class="lead">Tem um arquivo .lbrn2 mas não tem o LightBurn? Solte-o aqui e receba o desenho em SVG (xTool Creative Space, Glowforge, Cricut, Inkscape), DXF, PDF ou imagem de 300 dpi, no tamanho real em milímetros, com camadas e cores. Tudo acontece no seu computador: nada é enviado.</p>
+  <div id="drop">
+    <p><strong>Solte aqui os arquivos .lbrn ou .lbrn2</strong></p>
+    <p class="small">ou</p>
+    <label class="btn">Escolher arquivos<input id="pick" type="file" accept=".lbrn,.lbrn2" multiple hidden></label>
+  </div>
+  <p class="small"><label><input type="checkbox" id="black"> todas as linhas em preto</label> &nbsp; <label><input type="checkbox" id="hidden"> incluir camadas ocultas</label></p>
+  <div id="bar"><button id="all" class="btn">Baixar tudo (ZIP)</button></div>
+  <div id="files"></div>
+  <h2>Como funciona</h2>
+  <ol><li>Solte um ou mais arquivos .lbrn ou .lbrn2 (ou clique em “Escolher arquivos”).</li><li>Compare a prévia com a que o LightBurn salvou no arquivo: as linhas coloridas são o resultado, uma cor por camada do LightBurn.</li><li>Baixe o SVG para xTool Creative Space, Glowforge, Cricut Design Space, Inkscape ou Illustrator; o DXF para CAD, CNC e outros programas de laser; o PDF para imprimir; o PNG (transparente) ou o JPG em 300 dpi como imagem.</li></ol>
+  <h2>Perguntas</h2>
+  <details><summary>O que é um arquivo .lbrn2?</summary><p>O formato de projeto do LightBurn, o programa de gravação a laser. .lbrn2 é o formato atual e .lbrn o antigo. Muitos modelos de laser, grátis e pagos, são compartilhados assim. Outros programas (xTool Creative Space, Glowforge, Cricut, LaserGRBL) não conseguem abri-lo.</p></details>
+  <details><summary>Meus arquivos são enviados?</summary><p>Não. A conversão acontece no seu navegador com JavaScript. Depois de carregada, a página funciona offline.</p></details>
+  <details><summary>O que é convertido?</summary><p>Todas as formas: linhas, curvas, retângulos (também arredondados), círculos e elipses, polígonos, grupos, texto salvo como contorno e imagens para gravar (SVG/PNG). Tamanho e posição reais em milímetros, uma camada e uma cor por camada do LightBurn. Não convertido: configurações do laser (velocidade, potência, passadas); texto salvo sem contorno fica como texto simples.</p></details>
+  <details><summary>SVG ou DXF?</summary><p>O SVG mantém as curvas exatas e as imagens: para xTool Creative Space, Glowforge, Cricut, Inkscape ou Illustrator. O DXF usa polilinhas finas (0,01 mm), uma camada DXF por camada do LightBurn: para CAD, CNC e programas de laser que preferem DXF. Ambos em milímetros.</p></details>
+  <details><summary>O tamanho vai ficar certo?</summary><p>Sim: SVG, DXF e PDF estão em milímetros, no tamanho salvo no arquivo. Se um programa perguntar, escolha milímetros (DXF) ou mantenha o tamanho do arquivo (SVG). PNG e JPG têm 300 dpi.</p></details>
+  <details><summary>Posso converter modelos que comprei?</summary><p>Para uso próprio depende da licença do modelo: algumas lojas proíbem outros formatos. Muitos designers também vendem o SVG diretamente.</p></details>
+  <footer><nav class="guides" aria-label="Guias"><strong>Guias:</strong> <a href="../pt/converter-lbrn2-para-dxf/">Converter .lbrn2 para DXF</a> · <a href="../pt/converter-lbrn-para-pdf/">Converter arquivo LightBurn para PDF</a> · <a href="../pt/converter-lbrn2-para-png-jpg/">Converter .lbrn2 para PNG ou JPG</a> · <a href="../pt/arquivo-lightburn-para-xtool-glowforge/">Arquivo LightBurn para xTool, Glowforge ou Cricut</a> · <a href="../pt/abrir-arquivo-lbrn2-online/">Abrir arquivo .lbrn2 sem o LightBurn</a></nav><p><a href="https://arvtekearn.github.io/studio3-convert/pt/">Arquivos Silhouette .studio3? Conversor studio3</a> · <a href="https://arvtekearn.github.io/fcm-convert/pt/">Arquivos Brother ScanNCut .fcm? Conversor FCM</a> · <a href="https://arvtekearn.github.io/single-line-text/">Escrever com Cricut, Silhouette ou laser? Gerador de fonte de linha única (em inglês)</a></p><p>Grátis e de código aberto. Sem ligação com a LightBurn Software. LightBurn é marca deles. <a href="https://github.com/ArvtekEarn/lightburn-convert">Código-fonte</a></p></footer>
+</main>
+<script>window.T = {"lang": "pt", "path": "pt/", "title": "Converter LBRN / LBRN2 para SVG – abrir arquivo LightBurn online, grátis (SVG, DXF, PDF, PNG)", "desc": "Converta arquivos LightBurn .lbrn e .lbrn2 para SVG, DXF, PDF, PNG ou JPG sem o LightBurn. Camadas e cores mantidas, tamanho real em mm. Grátis, nada é enviado.", "h1": "Arquivo LightBurn .lbrn / .lbrn2 para SVG, DXF, PDF e PNG", "lead": "Tem um arquivo .lbrn2 mas não tem o LightBurn? Solte-o aqui e receba o desenho em SVG (xTool Creative Space, Glowforge, Cricut, Inkscape), DXF, PDF ou imagem de 300 dpi, no tamanho real em milímetros, com camadas e cores. Tudo acontece no seu computador: nada é enviado.", "drop": "Solte aqui os arquivos .lbrn ou .lbrn2", "pick": "Escolher arquivos", "or": "ou", "opt_black": "todas as linhas em preto", "opt_hidden": "incluir camadas ocultas", "all": "Baixar tudo (ZIP)", "shapes": "formas", "layers": "camadas", "err_bad": "Não foi possível ler este arquivo. É mesmo um projeto LightBurn (.lbrn ou .lbrn2)? Pode estar danificado ou incompleto.", "none": "Não há nada para desenhar neste arquivo.", "preview_saved": "Prévia salva pelo LightBurn", "preview_ours": "Convertido", "warn_text": "Há texto salvo sem o contorno das letras (fonte: {fonts}). Ele está no SVG e no PNG como texto e precisa dessa fonte no seu computador; não está no DXF nem no PDF. No LightBurn, “Converter em caminho” resolve isso.", "warn_images": "As imagens para gravar estão no SVG, no PNG e no JPG no lugar e tamanho certos; DXF e PDF têm só as linhas vetoriais.", "warn_image_missing": "Uma imagem deste arquivo não tem dados (o LightBurn guardou só um link): ela foi omitida.", "warn_unknown": "Alguns objetos de tipo desconhecido foram omitidos.", "warn_hidden": "Camadas ocultas omitidas: {layers}. Marque “incluir camadas ocultas” para tê-las.", "how_h": "Como funciona", "how_1": "Solte um ou mais arquivos .lbrn ou .lbrn2 (ou clique em “Escolher arquivos”).", "how_2": "Compare a prévia com a que o LightBurn salvou no arquivo: as linhas coloridas são o resultado, uma cor por camada do LightBurn.", "how_3": "Baixe o SVG para xTool Creative Space, Glowforge, Cricut Design Space, Inkscape ou Illustrator; o DXF para CAD, CNC e outros programas de laser; o PDF para imprimir; o PNG (transparente) ou o JPG em 300 dpi como imagem.", "faq_h": "Perguntas", "q1": "O que é um arquivo .lbrn2?", "a1": "O formato de projeto do LightBurn, o programa de gravação a laser. .lbrn2 é o formato atual e .lbrn o antigo. Muitos modelos de laser, grátis e pagos, são compartilhados assim. Outros programas (xTool Creative Space, Glowforge, Cricut, LaserGRBL) não conseguem abri-lo.", "q2": "Meus arquivos são enviados?", "a2": "Não. A conversão acontece no seu navegador com JavaScript. Depois de carregada, a página funciona offline.", "q3": "O que é convertido?", "a3": "Todas as formas: linhas, curvas, retângulos (também arredondados), círculos e elipses, polígonos, grupos, texto salvo como contorno e imagens para gravar (SVG/PNG). Tamanho e posição reais em milímetros, uma camada e uma cor por camada do LightBurn. Não convertido: configurações do laser (velocidade, potência, passadas); texto salvo sem contorno fica como texto simples.", "q4": "SVG ou DXF?", "a4": "O SVG mantém as curvas exatas e as imagens: para xTool Creative Space, Glowforge, Cricut, Inkscape ou Illustrator. O DXF usa polilinhas finas (0,01 mm), uma camada DXF por camada do LightBurn: para CAD, CNC e programas de laser que preferem DXF. Ambos em milímetros.", "q5": "O tamanho vai ficar certo?", "a5": "Sim: SVG, DXF e PDF estão em milímetros, no tamanho salvo no arquivo. Se um programa perguntar, escolha milímetros (DXF) ou mantenha o tamanho do arquivo (SVG). PNG e JPG têm 300 dpi.", "q6": "Posso converter modelos que comprei?", "a6": "Para uso próprio depende da licença do modelo: algumas lojas proíbem outros formatos. Muitos designers também vendem o SVG diretamente.", "foot": "Grátis e de código aberto. Sem ligação com a LightBurn Software. LightBurn é marca deles.", "src": "Código-fonte", "also": "Arquivos Silhouette .studio3? Conversor studio3", "also2": "Arquivos Brother ScanNCut .fcm? Conversor FCM", "warn_damaged": "Alguns objetos deste arquivo estão danificados e foram omitidos ({n}). O resto foi convertido.", "also_slt": "Escrever com Cricut, Silhouette ou laser? Gerador de fonte de linha única (em inglês)", "also_slt_href": "", "home_path": "pt/"};</script>
+<script type="module" src="../app.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Arquivo LightBurn .lbrn / .lbrn2 para SVG, DXF, PDF e PNG", "url": "https://arvtekearn.github.io/lightburn-convert/pt/", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "inLanguage": "pt", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "description": "Converta arquivos LightBurn .lbrn e .lbrn2 para SVG, DXF, PDF, PNG ou JPG sem o LightBurn. Camadas e cores mantidas, tamanho real em mm. Grátis, nada é enviado."}</script>
+</body>
+</html>
