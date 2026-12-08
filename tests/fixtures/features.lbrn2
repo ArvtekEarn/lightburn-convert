@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-written test project (CC0, lightburn-convert). Covers every shape kind and the encodings seen in public files. -->
+<LightBurnProject AppVersion="1.7.03" FormatVersion="1" MaterialHeight="0" MirrorX="False" MirrorY="False">
+    <Thumbnail Source="iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAD0lEQVR4nGP4jwMwDC0JALoev0Ewkwr8AAAAAElFTkSuQmCC"/>
+    <CutSetting type="Cut">
+        <index Value="0"/>
+        <name Value="Outline cut"/>
+        <speed Value="10"/>
+    </CutSetting>
+    <CutSetting type="Scan">
+        <index Value="1"/>
+        <name Value="C01"/>
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="5"/>
+        <name Value="C05"/>
+        <doOutput Value="0"/>
+        <hide Value="1"/>
+    </CutSetting>
+    <CutSetting type="Tool">
+        <index Value="30"/>
+        <name Value="T1"/>
+    </CutSetting>
+    <Shape Type="Rect" CutIndex="0" W="100" H="50" Cr="0">
+        <XForm>1 0 0 1 60 40</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="0" W="20" H="10" Cr="3">
+        <XForm>1 0 0 1 30 30</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="1" Rx="5" Ry="3">
+        <XForm>1 0 0 1 80 50</XForm>
+    </Shape>
+    <Shape Type="Polygon" CutIndex="1" Rx="4" Ry="4" N="3">
+        <XForm>1 0 0 1 50 50</XForm>
+    </Shape>
+    <Shape Type="Path" CutIndex="0" VertID="0" PrimID="0">
+        <XForm>1 0 0 1 0 0</XForm>
+        <VertList>V20 20c0x1c1x1V30 20c0x30c0y25c1x1V40 30c0x1c1y30V20 30c0x1c1x1</VertList>
+        <PrimList>L0 1B1 2L2 3L3 0</PrimList>
+    </Shape>
+    <Shape Type="Path" CutIndex="0" VertID="0" PrimID="0">
+        <XForm>1 0 0 1 0 -15</XForm>
+    </Shape>
+    <Shape Type="Path" CutIndex="0" VertID="1" PrimID="1">
+        <XForm>1 0 0 1 0 0</XForm>
+        <VertList>V90 20c0x1c1x1V100 20c0x1c1x1V100 30c0x1c1x1</VertList>
+        <PrimList>LineOpen</PrimList>
+    </Shape>
+    <Shape Type="Group">
+        <XForm>1 0 0 1 10 0</XForm>
+        <Children>
+            <Shape Type="Text" CutIndex="0" Font="Arial,-1,100,5,50,0,0,0,0,0" Str="AB" H="5" LS="0" LnS="0" Ah="1" Av="1" Weld="1" HasBackupPath="1">
+                <XForm>1 0 0 1 50 10</XForm>
+                <BackupPath Type="Path" CutIndex="0">
+                    <XForm>1 0 0 1 50 10</XForm>
+                    <VertList>V-2 -2c0x1c1x1V2 -2c0x1c1x1V2 2c0x1c1x1V-2 2c0x1c1x1</VertList>
+                    <PrimList>LineClosed</PrimList>
+                </BackupPath>
+            </Shape>
+            <Shape Type="Text" CutIndex="1" Font="Gill Sans,-1,100,5,50,0,0,0,0,0" Str="Line 1&#10;Ça &amp; été" H="4" Ah="0" Av="0">
+                <XForm>1 0 0 1 20 60</XForm>
+            </Shape>
+        </Children>
+    </Shape>
+    <Shape Type="Bitmap" CutIndex="1" W="8" H="4" Gamma="1" SourceHash="7" Data="iVBORw0KGgoAAAANSUhEUgAAAAQAAAACCAIAAADwyuo0AAAAEElEQVR4nGM4IScHRwzIHABvCgghBqXSdgAAAABJRU5ErkJggg==">
+        <XForm>1 0 0 1 100 60</XForm>
+    </Shape>
+    <Shape Type="Bitmap" CutIndex="1" W="8" H="4" Gamma="1" SourceHash="7">
+        <XForm>0 1 -1 0 100 80</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="5" Rx="2" Ry="2">
+        <XForm>1 0 0 1 10 70</XForm>
+    </Shape>
+    <Shape Type="Rect" CutIndex="30" W="120" H="90">
+        <XForm>1 0 0 1 60 45</XForm>
+    </Shape>
+    <Notes ShowOnLoad="0" Notes=""/>
+</LightBurnProject>

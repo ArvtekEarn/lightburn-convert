@@ -1,0 +1,462 @@
+{
+ "_ui": {
+  "en": {
+   "guides": "Guides",
+   "home": "LightBurn converter (all formats)"
+  },
+  "fr": {
+   "guides": "Guides",
+   "home": "Convertisseur LightBurn (tous les formats)"
+  },
+  "de": {
+   "guides": "Anleitungen",
+   "home": "LightBurn-Konverter (alle Formate)"
+  },
+  "it": {
+   "guides": "Guide",
+   "home": "Convertitore LightBurn (tutti i formati)"
+  },
+  "nl": {
+   "guides": "Handleidingen",
+   "home": "LightBurn-converter (alle formaten)"
+  },
+  "es": {
+   "guides": "Guías",
+   "home": "Conversor LightBurn (todos los formatos)"
+  },
+  "pt": {
+   "guides": "Guias",
+   "home": "Conversor LightBurn (todos os formatos)"
+  }
+ },
+ "dxf": {
+  "en": {
+   "slug": "lbrn2-to-dxf",
+   "title": "LBRN2 to DXF converter online – LightBurn file to DXF, free",
+   "desc": "Convert LightBurn .lbrn2 and .lbrn files to DXF (R12, millimetres) online, one DXF layer per LightBurn layer. Free, no LightBurn needed, nothing uploaded.",
+   "h1": "Convert .lbrn2 to DXF",
+   "lead": "Drop a LightBurn project below and download a DXF that CAD, CNC and laser programs read: R12, in millimetres, each LightBurn layer as its own DXF layer with a matching colour.",
+   "steps": [
+    "Drop the .lbrn2 or .lbrn file in the box above.",
+    "Check the preview and the list of layers; tick “include hidden layers” if you need those too.",
+    "Click DXF. When the program asks for units, choose millimetres."
+   ]
+  },
+  "fr": {
+   "slug": "convertir-lbrn2-en-dxf",
+   "title": "Convertir LBRN2 en DXF en ligne – fichier LightBurn en DXF, gratuit",
+   "desc": "Convertissez un fichier LightBurn .lbrn2 ou .lbrn en DXF (R12, millimètres) en ligne, un calque DXF par calque LightBurn. Gratuit, sans LightBurn, rien n’est envoyé.",
+   "h1": "Convertir un .lbrn2 en DXF",
+   "lead": "Déposez un projet LightBurn ci-dessous et téléchargez un DXF lisible par les logiciels de CAO, CNC et laser : R12, en millimètres, chaque calque LightBurn dans son propre calque DXF, avec une couleur proche.",
+   "steps": [
+    "Déposez le fichier .lbrn2 ou .lbrn dans le cadre ci-dessus.",
+    "Vérifiez l’aperçu et la liste des calques ; cochez « inclure les calques masqués » si besoin.",
+    "Cliquez sur DXF. Si le logiciel demande l’unité, choisissez les millimètres."
+   ]
+  },
+  "de": {
+   "slug": "lbrn2-in-dxf-umwandeln",
+   "title": "LBRN2 in DXF umwandeln – LightBurn-Datei online in DXF, kostenlos",
+   "desc": "LightBurn-Dateien (.lbrn2, .lbrn) online in DXF umwandeln (R12, Millimeter), eine DXF-Ebene pro LightBurn-Ebene. Kostenlos, ohne LightBurn, nichts wird hochgeladen.",
+   "h1": ".lbrn2 in DXF umwandeln",
+   "lead": "LightBurn-Projekt unten hineinziehen und eine DXF herunterladen, die CAD-, CNC- und Laserprogramme lesen: R12, in Millimetern, jede LightBurn-Ebene als eigene DXF-Ebene mit passender Farbe.",
+   "steps": [
+    "Die .lbrn2- oder .lbrn-Datei in das Feld oben ziehen.",
+    "Vorschau und Ebenenliste prüfen; bei Bedarf „ausgeblendete Ebenen mitnehmen“ anhaken.",
+    "Auf DXF klicken. Fragt das Programm nach der Einheit: Millimeter."
+   ]
+  },
+  "it": {
+   "slug": "convertire-lbrn2-in-dxf",
+   "title": "Convertire LBRN2 in DXF online – file LightBurn in DXF, gratis",
+   "desc": "Converti file LightBurn .lbrn2 e .lbrn in DXF (R12, millimetri) online, un livello DXF per livello LightBurn. Gratis, senza LightBurn, nessun caricamento.",
+   "h1": "Convertire un .lbrn2 in DXF",
+   "lead": "Trascina qui sotto un progetto LightBurn e scarica un DXF che i programmi CAD, CNC e laser leggono: R12, in millimetri, ogni livello LightBurn in un livello DXF con un colore simile.",
+   "steps": [
+    "Trascina il file .lbrn2 o .lbrn nel riquadro qui sopra.",
+    "Controlla l’anteprima e l’elenco dei livelli; spunta «includi i livelli nascosti» se servono.",
+    "Clicca DXF. Se il programma chiede l’unità, scegli millimetri."
+   ]
+  },
+  "nl": {
+   "slug": "lbrn2-naar-dxf",
+   "title": "LBRN2 naar DXF omzetten – LightBurn-bestand online naar DXF, gratis",
+   "desc": "Zet LightBurn-bestanden (.lbrn2, .lbrn) online om naar DXF (R12, millimeters), één DXF-laag per LightBurn-laag. Gratis, zonder LightBurn, niets wordt geüpload.",
+   "h1": ".lbrn2 naar DXF omzetten",
+   "lead": "Sleep een LightBurn-project hieronder en download een DXF die CAD-, CNC- en laserprogramma’s lezen: R12, in millimeters, elke LightBurn-laag als eigen DXF-laag met een passende kleur.",
+   "steps": [
+    "Sleep het .lbrn2- of .lbrn-bestand in het vak hierboven.",
+    "Controleer het voorbeeld en de lagen; vink zo nodig „verborgen lagen meenemen” aan.",
+    "Klik op DXF. Vraagt het programma naar de eenheid: millimeters."
+   ]
+  },
+  "es": {
+   "slug": "convertir-lbrn2-a-dxf",
+   "title": "Convertir LBRN2 a DXF online – archivo LightBurn a DXF, gratis",
+   "desc": "Convierte archivos LightBurn .lbrn2 y .lbrn a DXF (R12, milímetros) online, una capa DXF por capa de LightBurn. Gratis, sin LightBurn, no se sube nada.",
+   "h1": "Convertir un .lbrn2 a DXF",
+   "lead": "Suelta abajo un proyecto LightBurn y descarga un DXF que leen los programas CAD, CNC y láser: R12, en milímetros, cada capa de LightBurn en su propia capa DXF con un color parecido.",
+   "steps": [
+    "Suelta el archivo .lbrn2 o .lbrn en el recuadro de arriba.",
+    "Revisa la vista previa y la lista de capas; marca «incluir capas ocultas» si las necesitas.",
+    "Haz clic en DXF. Si el programa pregunta las unidades, elige milímetros."
+   ]
+  },
+  "pt": {
+   "slug": "converter-lbrn2-para-dxf",
+   "title": "Converter LBRN2 para DXF online – arquivo LightBurn para DXF, grátis",
+   "desc": "Converta arquivos LightBurn .lbrn2 e .lbrn para DXF (R12, milímetros) online, uma camada DXF por camada do LightBurn. Grátis, sem LightBurn, nada é enviado.",
+   "h1": "Converter .lbrn2 para DXF",
+   "lead": "Solte abaixo um projeto LightBurn e baixe um DXF que programas de CAD, CNC e laser leem: R12, em milímetros, cada camada do LightBurn numa camada DXF própria, com cor parecida.",
+   "steps": [
+    "Solte o arquivo .lbrn2 ou .lbrn no quadro acima.",
+    "Confira a prévia e a lista de camadas; marque “incluir camadas ocultas” se precisar.",
+    "Clique em DXF. Se o programa pedir a unidade, escolha milímetros."
+   ]
+  }
+ },
+ "pdf": {
+  "en": {
+   "slug": "lbrn-to-pdf",
+   "title": "LBRN / LBRN2 to PDF – LightBurn file to PDF online, free",
+   "desc": "Turn a LightBurn .lbrn or .lbrn2 file into a vector PDF at real size, to print, share or open anywhere. Free, no LightBurn, nothing uploaded.",
+   "h1": "Convert a LightBurn file to PDF",
+   "lead": "Drop a .lbrn or .lbrn2 file and download a one-page vector PDF at the real size of the design, lines in their layer colours. Good for printing a template, checking a design or sending it to someone without LightBurn.",
+   "steps": [
+    "Drop the file in the box above.",
+    "Check the preview.",
+    "Click PDF. Print at 100 % (“actual size”) to keep the measurements."
+   ]
+  },
+  "fr": {
+   "slug": "convertir-lbrn-en-pdf",
+   "title": "Convertir LBRN / LBRN2 en PDF – fichier LightBurn en PDF en ligne, gratuit",
+   "desc": "Transformez un fichier LightBurn .lbrn ou .lbrn2 en PDF vectoriel à taille réelle, pour imprimer, partager ou ouvrir partout. Gratuit, sans LightBurn, rien n’est envoyé.",
+   "h1": "Convertir un fichier LightBurn en PDF",
+   "lead": "Déposez un fichier .lbrn ou .lbrn2 et téléchargez un PDF vectoriel d’une page à la taille réelle du dessin, lignes aux couleurs de leurs calques. Pratique pour imprimer un gabarit, vérifier un modèle ou l’envoyer à quelqu’un qui n’a pas LightBurn.",
+   "steps": [
+    "Déposez le fichier dans le cadre ci-dessus.",
+    "Vérifiez l’aperçu.",
+    "Cliquez sur PDF. Imprimez à 100 % (« taille réelle ») pour garder les mesures."
+   ]
+  },
+  "de": {
+   "slug": "lbrn-in-pdf-umwandeln",
+   "title": "LBRN / LBRN2 in PDF umwandeln – LightBurn-Datei online als PDF, kostenlos",
+   "desc": "LightBurn-Datei (.lbrn, .lbrn2) in ein Vektor-PDF in Originalgröße umwandeln, zum Drucken, Teilen oder Öffnen überall. Kostenlos, ohne LightBurn, nichts wird hochgeladen.",
+   "h1": "LightBurn-Datei in PDF umwandeln",
+   "lead": "Eine .lbrn- oder .lbrn2-Datei hineinziehen und ein einseitiges Vektor-PDF in Originalgröße herunterladen, Linien in ihren Ebenenfarben. Praktisch, um eine Schablone zu drucken, ein Motiv zu prüfen oder es jemandem ohne LightBurn zu schicken.",
+   "steps": [
+    "Die Datei in das Feld oben ziehen.",
+    "Vorschau prüfen.",
+    "Auf PDF klicken. Mit 100 % („tatsächliche Größe“) drucken, damit die Maße stimmen."
+   ]
+  },
+  "it": {
+   "slug": "convertire-lbrn-in-pdf",
+   "title": "Convertire LBRN / LBRN2 in PDF – file LightBurn in PDF online, gratis",
+   "desc": "Trasforma un file LightBurn .lbrn o .lbrn2 in un PDF vettoriale a grandezza reale, da stampare, condividere o aprire ovunque. Gratis, senza LightBurn, nessun caricamento.",
+   "h1": "Convertire un file LightBurn in PDF",
+   "lead": "Trascina un file .lbrn o .lbrn2 e scarica un PDF vettoriale di una pagina alla grandezza reale del disegno, con le linee nei colori dei livelli. Utile per stampare una sagoma, controllare un modello o mandarlo a chi non ha LightBurn.",
+   "steps": [
+    "Trascina il file nel riquadro qui sopra.",
+    "Controlla l’anteprima.",
+    "Clicca PDF. Stampa al 100 % («dimensioni effettive») per mantenere le misure."
+   ]
+  },
+  "nl": {
+   "slug": "lbrn-naar-pdf",
+   "title": "LBRN / LBRN2 naar PDF – LightBurn-bestand online naar PDF, gratis",
+   "desc": "Maak van een LightBurn-bestand (.lbrn, .lbrn2) een vector-PDF op echte maat, om te printen, te delen of overal te openen. Gratis, zonder LightBurn, niets wordt geüpload.",
+   "h1": "LightBurn-bestand naar PDF",
+   "lead": "Sleep een .lbrn- of .lbrn2-bestand hierheen en download een vector-PDF van één pagina op echte maat, lijnen in de kleuren van hun laag. Handig om een sjabloon te printen, een ontwerp te controleren of het te sturen naar iemand zonder LightBurn.",
+   "steps": [
+    "Sleep het bestand in het vak hierboven.",
+    "Controleer het voorbeeld.",
+    "Klik op PDF. Print op 100 % („werkelijke grootte”) om de maten te houden."
+   ]
+  },
+  "es": {
+   "slug": "convertir-lbrn-a-pdf",
+   "title": "Convertir LBRN / LBRN2 a PDF – archivo LightBurn a PDF online, gratis",
+   "desc": "Convierte un archivo LightBurn .lbrn o .lbrn2 en un PDF vectorial a tamaño real, para imprimir, compartir o abrir en cualquier sitio. Gratis, sin LightBurn, no se sube nada.",
+   "h1": "Convertir un archivo LightBurn a PDF",
+   "lead": "Suelta un archivo .lbrn o .lbrn2 y descarga un PDF vectorial de una página al tamaño real del diseño, con las líneas en los colores de sus capas. Útil para imprimir una plantilla, revisar un diseño o enviarlo a alguien sin LightBurn.",
+   "steps": [
+    "Suelta el archivo en el recuadro de arriba.",
+    "Revisa la vista previa.",
+    "Haz clic en PDF. Imprime al 100 % («tamaño real») para conservar las medidas."
+   ]
+  },
+  "pt": {
+   "slug": "converter-lbrn-para-pdf",
+   "title": "Converter LBRN / LBRN2 para PDF – arquivo LightBurn em PDF online, grátis",
+   "desc": "Transforme um arquivo LightBurn .lbrn ou .lbrn2 em PDF vetorial no tamanho real, para imprimir, compartilhar ou abrir em qualquer lugar. Grátis, sem LightBurn, nada é enviado.",
+   "h1": "Converter arquivo LightBurn para PDF",
+   "lead": "Solte um arquivo .lbrn ou .lbrn2 e baixe um PDF vetorial de uma página no tamanho real do desenho, com as linhas nas cores das camadas. Útil para imprimir um gabarito, conferir um modelo ou enviá-lo a quem não tem LightBurn.",
+   "steps": [
+    "Solte o arquivo no quadro acima.",
+    "Confira a prévia.",
+    "Clique em PDF. Imprima em 100 % (“tamanho real”) para manter as medidas."
+   ]
+  }
+ },
+ "png": {
+  "en": {
+   "slug": "lbrn2-to-png-jpg",
+   "title": "LBRN2 to PNG or JPG – LightBurn file to image online, free",
+   "desc": "Convert a LightBurn .lbrn2 or .lbrn file to a PNG (transparent) or JPG image at 300 dpi, with engraving images included. Free, nothing uploaded.",
+   "h1": "Convert .lbrn2 to PNG or JPG",
+   "lead": "Drop a LightBurn file and get a 300 dpi image of the whole design, engraving images included: PNG with a transparent background or JPG on white. Handy for a shop listing, a preview or a print.",
+   "steps": [
+    "Drop the .lbrn2 or .lbrn file in the box above.",
+    "Tick “all lines black” for a clean black drawing, or keep the layer colours.",
+    "Click PNG or JPG. The image prints at the real size of the design (300 dpi, up to 8000 px)."
+   ]
+  },
+  "fr": {
+   "slug": "convertir-lbrn2-en-png-jpg",
+   "title": "Convertir LBRN2 en PNG ou JPG – fichier LightBurn en image, gratuit",
+   "desc": "Convertissez un fichier LightBurn .lbrn2 ou .lbrn en image PNG (transparente) ou JPG en 300 dpi, images à graver comprises. Gratuit, rien n’est envoyé.",
+   "h1": "Convertir un .lbrn2 en PNG ou JPG",
+   "lead": "Déposez un fichier LightBurn et obtenez une image 300 dpi de tout le dessin, images à graver comprises : PNG sur fond transparent ou JPG sur fond blanc. Pratique pour une annonce, un aperçu ou une impression.",
+   "steps": [
+    "Déposez le fichier .lbrn2 ou .lbrn dans le cadre ci-dessus.",
+    "Cochez « toutes les lignes en noir » pour un dessin noir net, ou gardez les couleurs des calques.",
+    "Cliquez sur PNG ou JPG. L’image s’imprime à la taille réelle du dessin (300 dpi, jusqu’à 8000 px)."
+   ]
+  },
+  "de": {
+   "slug": "lbrn2-in-png-jpg-umwandeln",
+   "title": "LBRN2 in PNG oder JPG umwandeln – LightBurn-Datei als Bild, kostenlos",
+   "desc": "LightBurn-Datei (.lbrn2, .lbrn) in ein PNG (transparent) oder JPG mit 300 dpi umwandeln, Gravurbilder inklusive. Kostenlos, nichts wird hochgeladen.",
+   "h1": ".lbrn2 in PNG oder JPG umwandeln",
+   "lead": "LightBurn-Datei hineinziehen und ein Bild des ganzen Motivs mit 300 dpi erhalten, Gravurbilder inklusive: PNG mit transparentem Hintergrund oder JPG auf Weiß. Praktisch für einen Shop-Eintrag, eine Vorschau oder einen Ausdruck.",
+   "steps": [
+    "Die .lbrn2- oder .lbrn-Datei in das Feld oben ziehen.",
+    "„alle Linien schwarz“ anhaken für eine saubere schwarze Zeichnung, oder die Ebenenfarben behalten.",
+    "Auf PNG oder JPG klicken. Das Bild druckt in Originalgröße (300 dpi, bis 8000 px)."
+   ]
+  },
+  "it": {
+   "slug": "convertire-lbrn2-in-png-jpg",
+   "title": "Convertire LBRN2 in PNG o JPG – file LightBurn in immagine, gratis",
+   "desc": "Converti un file LightBurn .lbrn2 o .lbrn in un’immagine PNG (trasparente) o JPG a 300 dpi, immagini da incidere comprese. Gratis, nessun caricamento.",
+   "h1": "Convertire un .lbrn2 in PNG o JPG",
+   "lead": "Trascina un file LightBurn e ottieni un’immagine a 300 dpi di tutto il disegno, immagini da incidere comprese: PNG su sfondo trasparente o JPG su bianco. Comodo per un annuncio, un’anteprima o una stampa.",
+   "steps": [
+    "Trascina il file .lbrn2 o .lbrn nel riquadro qui sopra.",
+    "Spunta «tutte le linee in nero» per un disegno nero pulito, o tieni i colori dei livelli.",
+    "Clicca PNG o JPG. L’immagine si stampa alla grandezza reale (300 dpi, fino a 8000 px)."
+   ]
+  },
+  "nl": {
+   "slug": "lbrn2-naar-png-jpg",
+   "title": "LBRN2 naar PNG of JPG – LightBurn-bestand naar afbeelding, gratis",
+   "desc": "Zet een LightBurn-bestand (.lbrn2, .lbrn) om naar een PNG (transparant) of JPG op 300 dpi, met graveerafbeeldingen. Gratis, niets wordt geüpload.",
+   "h1": ".lbrn2 naar PNG of JPG",
+   "lead": "Sleep een LightBurn-bestand hierheen en krijg een afbeelding van 300 dpi van het hele ontwerp, met graveerafbeeldingen: PNG met transparante achtergrond of JPG op wit. Handig voor een webshop, een voorbeeld of een print.",
+   "steps": [
+    "Sleep het .lbrn2- of .lbrn-bestand in het vak hierboven.",
+    "Vink „alle lijnen zwart” aan voor een strakke zwarte tekening, of houd de laagkleuren.",
+    "Klik op PNG of JPG. De afbeelding print op echte maat (300 dpi, tot 8000 px)."
+   ]
+  },
+  "es": {
+   "slug": "convertir-lbrn2-a-png-jpg",
+   "title": "Convertir LBRN2 a PNG o JPG – archivo LightBurn a imagen, gratis",
+   "desc": "Convierte un archivo LightBurn .lbrn2 o .lbrn en imagen PNG (transparente) o JPG a 300 ppp, con las imágenes para grabar. Gratis, no se sube nada.",
+   "h1": "Convertir un .lbrn2 a PNG o JPG",
+   "lead": "Suelta un archivo LightBurn y obtén una imagen a 300 ppp de todo el diseño, imágenes para grabar incluidas: PNG con fondo transparente o JPG sobre blanco. Útil para una tienda, una vista previa o imprimir.",
+   "steps": [
+    "Suelta el archivo .lbrn2 o .lbrn en el recuadro de arriba.",
+    "Marca «todas las líneas en negro» para un dibujo negro limpio, o deja los colores de las capas.",
+    "Haz clic en PNG o JPG. La imagen se imprime a tamaño real (300 ppp, hasta 8000 px)."
+   ]
+  },
+  "pt": {
+   "slug": "converter-lbrn2-para-png-jpg",
+   "title": "Converter LBRN2 para PNG ou JPG – arquivo LightBurn em imagem, grátis",
+   "desc": "Converta um arquivo LightBurn .lbrn2 ou .lbrn em imagem PNG (transparente) ou JPG em 300 dpi, com as imagens para gravar. Grátis, nada é enviado.",
+   "h1": "Converter .lbrn2 para PNG ou JPG",
+   "lead": "Solte um arquivo LightBurn e receba uma imagem em 300 dpi do desenho inteiro, imagens para gravar incluídas: PNG com fundo transparente ou JPG em branco. Útil para um anúncio, uma prévia ou impressão.",
+   "steps": [
+    "Solte o arquivo .lbrn2 ou .lbrn no quadro acima.",
+    "Marque “todas as linhas em preto” para um desenho preto limpo, ou mantenha as cores das camadas.",
+    "Clique em PNG ou JPG. A imagem imprime no tamanho real (300 dpi, até 8000 px)."
+   ]
+  }
+ },
+ "xtool": {
+  "en": {
+   "slug": "lightburn-file-to-xtool-glowforge",
+   "title": "Open a LightBurn file in xTool Creative Space, Glowforge or Cricut – free",
+   "desc": "xTool Creative Space, Glowforge and Cricut cannot open .lbrn2. Convert the LightBurn file to SVG at real size, layers as colours, then import it. Free, nothing uploaded.",
+   "h1": "LightBurn file to xTool, Glowforge or Cricut",
+   "lead": "Bought or downloaded a design as .lbrn2 but your laser runs xTool Creative Space (XCS), Glowforge or another program? Convert it to SVG here: real size in millimetres, one colour per LightBurn layer, engraving images included, then import the SVG.",
+   "steps": [
+    "Drop the .lbrn2 or .lbrn file in the box above and click SVG.",
+    "In xTool Creative Space: Import › the SVG; in Glowforge: Upload; in Cricut Design Space: Upload › Upload image. Each colour comes in as its own group or operation.",
+    "Check the size after import (it should match the size shown on this page) and set your own speed and power: LightBurn’s laser settings are not converted, they depend on your machine."
+   ]
+  },
+  "fr": {
+   "slug": "fichier-lightburn-vers-xtool-glowforge",
+   "title": "Ouvrir un fichier LightBurn dans xTool Creative Space, Glowforge ou Cricut – gratuit",
+   "desc": "xTool Creative Space, Glowforge et Cricut n’ouvrent pas les .lbrn2. Convertissez le fichier LightBurn en SVG à taille réelle, calques en couleurs, puis importez-le. Gratuit, rien n’est envoyé.",
+   "h1": "Fichier LightBurn vers xTool, Glowforge ou Cricut",
+   "lead": "Vous avez acheté ou téléchargé un modèle en .lbrn2, mais votre laser tourne sous xTool Creative Space (XCS), Glowforge ou un autre logiciel ? Convertissez-le ici en SVG : taille réelle en millimètres, une couleur par calque LightBurn, images à graver comprises, puis importez le SVG.",
+   "steps": [
+    "Déposez le fichier .lbrn2 ou .lbrn dans le cadre ci-dessus et cliquez sur SVG.",
+    "Dans xTool Creative Space : Importer › le SVG ; dans Glowforge : Upload ; dans Cricut Design Space : Télécharger › Télécharger une image. Chaque couleur arrive comme un groupe ou une opération.",
+    "Vérifiez la taille après l’import (elle doit correspondre à celle affichée ici) et réglez votre vitesse et votre puissance : les réglages laser de LightBurn ne sont pas convertis, ils dépendent de votre machine."
+   ]
+  },
+  "de": {
+   "slug": "lightburn-datei-in-xtool-glowforge-oeffnen",
+   "title": "LightBurn-Datei in xTool Creative Space, Glowforge oder Cricut öffnen – kostenlos",
+   "desc": "xTool Creative Space, Glowforge und Cricut öffnen keine .lbrn2. LightBurn-Datei in SVG in Originalgröße umwandeln, Ebenen als Farben, dann importieren. Kostenlos, nichts wird hochgeladen.",
+   "h1": "LightBurn-Datei in xTool, Glowforge oder Cricut",
+   "lead": "Ein Motiv als .lbrn2 gekauft oder geladen, aber Ihr Laser läuft mit xTool Creative Space (XCS), Glowforge oder einem anderen Programm? Hier in SVG umwandeln: Originalgröße in Millimetern, eine Farbe pro LightBurn-Ebene, Gravurbilder inklusive, dann das SVG importieren.",
+   "steps": [
+    "Die .lbrn2- oder .lbrn-Datei in das Feld oben ziehen und auf SVG klicken.",
+    "In xTool Creative Space: Importieren › das SVG; in Glowforge: Upload; in Cricut Design Space: Hochladen › Bild hochladen. Jede Farbe kommt als eigene Gruppe oder Operation.",
+    "Nach dem Import die Größe prüfen (wie hier angezeigt) und eigene Geschwindigkeit und Leistung einstellen: LightBurns Lasereinstellungen werden nicht übernommen, sie hängen von Ihrer Maschine ab."
+   ]
+  },
+  "it": {
+   "slug": "file-lightburn-in-xtool-glowforge",
+   "title": "Aprire un file LightBurn in xTool Creative Space, Glowforge o Cricut – gratis",
+   "desc": "xTool Creative Space, Glowforge e Cricut non aprono i .lbrn2. Converti il file LightBurn in SVG a grandezza reale, livelli come colori, poi importalo. Gratis, nessun caricamento.",
+   "h1": "File LightBurn in xTool, Glowforge o Cricut",
+   "lead": "Hai comprato o scaricato un modello in .lbrn2 ma il tuo laser usa xTool Creative Space (XCS), Glowforge o un altro programma? Convertilo qui in SVG: grandezza reale in millimetri, un colore per livello LightBurn, immagini da incidere comprese, poi importa l’SVG.",
+   "steps": [
+    "Trascina il file .lbrn2 o .lbrn nel riquadro qui sopra e clicca SVG.",
+    "In xTool Creative Space: Importa › l’SVG; in Glowforge: Upload; in Cricut Design Space: Carica › Carica immagine. Ogni colore arriva come gruppo o operazione.",
+    "Controlla le dimensioni dopo l’importazione (devono corrispondere a quelle mostrate qui) e imposta velocità e potenza: le impostazioni laser di LightBurn non vengono convertite, dipendono dalla tua macchina."
+   ]
+  },
+  "nl": {
+   "slug": "lightburn-bestand-naar-xtool-glowforge",
+   "title": "LightBurn-bestand openen in xTool Creative Space, Glowforge of Cricut – gratis",
+   "desc": "xTool Creative Space, Glowforge en Cricut openen geen .lbrn2. Zet het LightBurn-bestand om naar SVG op echte maat, lagen als kleuren, en importeer het. Gratis, niets wordt geüpload.",
+   "h1": "LightBurn-bestand naar xTool, Glowforge of Cricut",
+   "lead": "Een ontwerp als .lbrn2 gekocht of gedownload, maar je laser draait op xTool Creative Space (XCS), Glowforge of een ander programma? Zet het hier om naar SVG: echte maat in millimeters, één kleur per LightBurn-laag, graveerafbeeldingen inbegrepen, en importeer de SVG.",
+   "steps": [
+    "Sleep het .lbrn2- of .lbrn-bestand in het vak hierboven en klik op SVG.",
+    "In xTool Creative Space: Importeren › de SVG; in Glowforge: Upload; in Cricut Design Space: Uploaden › Afbeelding uploaden. Elke kleur komt binnen als eigen groep of bewerking.",
+    "Controleer na het importeren de maat (gelijk aan die op deze pagina) en stel zelf snelheid en vermogen in: de laserinstellingen van LightBurn worden niet omgezet, die hangen af van je machine."
+   ]
+  },
+  "es": {
+   "slug": "archivo-lightburn-a-xtool-glowforge",
+   "title": "Abrir un archivo LightBurn en xTool Creative Space, Glowforge o Cricut – gratis",
+   "desc": "xTool Creative Space, Glowforge y Cricut no abren .lbrn2. Convierte el archivo LightBurn a SVG a tamaño real, capas como colores, e impórtalo. Gratis, no se sube nada.",
+   "h1": "Archivo LightBurn a xTool, Glowforge o Cricut",
+   "lead": "¿Compraste o descargaste un diseño en .lbrn2 pero tu láser usa xTool Creative Space (XCS), Glowforge u otro programa? Conviértelo aquí a SVG: tamaño real en milímetros, un color por capa de LightBurn, imágenes para grabar incluidas, y luego importa el SVG.",
+   "steps": [
+    "Suelta el archivo .lbrn2 o .lbrn en el recuadro de arriba y haz clic en SVG.",
+    "En xTool Creative Space: Importar › el SVG; en Glowforge: Upload; en Cricut Design Space: Subir › Subir imagen. Cada color llega como su propio grupo u operación.",
+    "Comprueba el tamaño tras importar (debe coincidir con el que muestra esta página) y pon tu velocidad y potencia: los ajustes láser de LightBurn no se convierten, dependen de tu máquina."
+   ]
+  },
+  "pt": {
+   "slug": "arquivo-lightburn-para-xtool-glowforge",
+   "title": "Abrir arquivo LightBurn no xTool Creative Space, Glowforge ou Cricut – grátis",
+   "desc": "xTool Creative Space, Glowforge e Cricut não abrem .lbrn2. Converta o arquivo LightBurn para SVG no tamanho real, camadas como cores, e importe. Grátis, nada é enviado.",
+   "h1": "Arquivo LightBurn para xTool, Glowforge ou Cricut",
+   "lead": "Comprou ou baixou um modelo em .lbrn2 mas o seu laser usa xTool Creative Space (XCS), Glowforge ou outro programa? Converta aqui para SVG: tamanho real em milímetros, uma cor por camada do LightBurn, imagens para gravar incluídas, e depois importe o SVG.",
+   "steps": [
+    "Solte o arquivo .lbrn2 ou .lbrn no quadro acima e clique em SVG.",
+    "No xTool Creative Space: Importar › o SVG; no Glowforge: Upload; no Cricut Design Space: Carregar › Carregar imagem. Cada cor entra como grupo ou operação própria.",
+    "Confira o tamanho depois de importar (igual ao mostrado aqui) e ajuste velocidade e potência: as configurações de laser do LightBurn não são convertidas, dependem da sua máquina."
+   ]
+  }
+ },
+ "open": {
+  "en": {
+   "slug": "open-lbrn2-file-online",
+   "title": "Open a .lbrn2 file online – LightBurn file viewer, free, no install",
+   "desc": "View a LightBurn .lbrn2 or .lbrn file in your browser without LightBurn: see the design, its size and layers, and the preview saved in the file. Free, nothing uploaded.",
+   "h1": "Open a .lbrn2 file without LightBurn",
+   "lead": "Just want to see what is in a .lbrn2 or .lbrn file before you buy LightBurn, or on a computer without it? Drop it here: you see the design at its real size, the list of layers in their LightBurn colours, and the preview LightBurn saved in the file.",
+   "steps": [
+    "Drop the file in the box above (works on Windows, Mac, Linux, Chromebook and tablets).",
+    "Read the size in millimetres and the layers under the file name.",
+    "To use the design elsewhere, download it as SVG, DXF, PDF, PNG or JPG."
+   ]
+  },
+  "fr": {
+   "slug": "ouvrir-fichier-lbrn2-en-ligne",
+   "title": "Ouvrir un fichier .lbrn2 en ligne – visionneuse LightBurn gratuite, sans installation",
+   "desc": "Affichez un fichier LightBurn .lbrn2 ou .lbrn dans votre navigateur sans LightBurn : le dessin, sa taille, ses calques et l’aperçu enregistré. Gratuit, rien n’est envoyé.",
+   "h1": "Ouvrir un fichier .lbrn2 sans LightBurn",
+   "lead": "Vous voulez juste voir ce que contient un fichier .lbrn2 ou .lbrn avant d’acheter LightBurn, ou sur un ordinateur qui ne l’a pas ? Déposez-le ici : vous voyez le dessin à sa taille réelle, la liste des calques dans leurs couleurs LightBurn et l’aperçu enregistré par LightBurn.",
+   "steps": [
+    "Déposez le fichier dans le cadre ci-dessus (Windows, Mac, Linux, Chromebook et tablettes).",
+    "Lisez la taille en millimètres et les calques sous le nom du fichier.",
+    "Pour utiliser le dessin ailleurs, téléchargez-le en SVG, DXF, PDF, PNG ou JPG."
+   ]
+  },
+  "de": {
+   "slug": "lbrn2-datei-online-oeffnen",
+   "title": ".lbrn2-Datei online öffnen – LightBurn-Viewer, kostenlos, ohne Installation",
+   "desc": "LightBurn-Datei (.lbrn2, .lbrn) im Browser ansehen, ohne LightBurn: Motiv, Größe, Ebenen und die gespeicherte Vorschau. Kostenlos, nichts wird hochgeladen.",
+   "h1": ".lbrn2-Datei ohne LightBurn öffnen",
+   "lead": "Sie wollen nur sehen, was in einer .lbrn2- oder .lbrn-Datei steckt, bevor Sie LightBurn kaufen, oder auf einem Computer ohne LightBurn? Hier hineinziehen: Sie sehen das Motiv in Originalgröße, die Ebenen in ihren LightBurn-Farben und die von LightBurn gespeicherte Vorschau.",
+   "steps": [
+    "Die Datei in das Feld oben ziehen (Windows, Mac, Linux, Chromebook und Tablets).",
+    "Größe in Millimetern und Ebenen unter dem Dateinamen ablesen.",
+    "Um das Motiv woanders zu nutzen: als SVG, DXF, PDF, PNG oder JPG herunterladen."
+   ]
+  },
+  "it": {
+   "slug": "aprire-file-lbrn2-online",
+   "title": "Aprire un file .lbrn2 online – visualizzatore LightBurn gratis, senza installare",
+   "desc": "Visualizza un file LightBurn .lbrn2 o .lbrn nel browser senza LightBurn: disegno, dimensioni, livelli e anteprima salvata. Gratis, nessun caricamento.",
+   "h1": "Aprire un file .lbrn2 senza LightBurn",
+   "lead": "Vuoi solo vedere cosa c’è in un file .lbrn2 o .lbrn prima di comprare LightBurn, o su un computer che non ce l’ha? Trascinalo qui: vedi il disegno alla grandezza reale, l’elenco dei livelli nei colori LightBurn e l’anteprima salvata da LightBurn.",
+   "steps": [
+    "Trascina il file nel riquadro qui sopra (Windows, Mac, Linux, Chromebook e tablet).",
+    "Leggi le dimensioni in millimetri e i livelli sotto il nome del file.",
+    "Per usare il disegno altrove, scaricalo in SVG, DXF, PDF, PNG o JPG."
+   ]
+  },
+  "nl": {
+   "slug": "lbrn2-bestand-online-openen",
+   "title": ".lbrn2-bestand online openen – LightBurn-viewer, gratis, zonder installatie",
+   "desc": "Bekijk een LightBurn-bestand (.lbrn2, .lbrn) in je browser zonder LightBurn: ontwerp, maat, lagen en het opgeslagen voorbeeld. Gratis, niets wordt geüpload.",
+   "h1": ".lbrn2-bestand openen zonder LightBurn",
+   "lead": "Wil je alleen zien wat er in een .lbrn2- of .lbrn-bestand zit voor je LightBurn koopt, of op een computer zonder LightBurn? Sleep het hierheen: je ziet het ontwerp op echte maat, de lagen in hun LightBurn-kleuren en het voorbeeld dat LightBurn opsloeg.",
+   "steps": [
+    "Sleep het bestand in het vak hierboven (Windows, Mac, Linux, Chromebook en tablets).",
+    "Lees de maat in millimeters en de lagen onder de bestandsnaam.",
+    "Om het ontwerp elders te gebruiken: download het als SVG, DXF, PDF, PNG of JPG."
+   ]
+  },
+  "es": {
+   "slug": "abrir-archivo-lbrn2-online",
+   "title": "Abrir un archivo .lbrn2 online – visor LightBurn gratis, sin instalar",
+   "desc": "Mira un archivo LightBurn .lbrn2 o .lbrn en tu navegador sin LightBurn: el diseño, su tamaño, sus capas y la vista previa guardada. Gratis, no se sube nada.",
+   "h1": "Abrir un archivo .lbrn2 sin LightBurn",
+   "lead": "¿Solo quieres ver qué hay en un archivo .lbrn2 o .lbrn antes de comprar LightBurn, o en un ordenador sin él? Suéltalo aquí: verás el diseño a tamaño real, la lista de capas en sus colores de LightBurn y la vista previa que guardó LightBurn.",
+   "steps": [
+    "Suelta el archivo en el recuadro de arriba (Windows, Mac, Linux, Chromebook y tabletas).",
+    "Lee el tamaño en milímetros y las capas bajo el nombre del archivo.",
+    "Para usar el diseño en otro programa, descárgalo en SVG, DXF, PDF, PNG o JPG."
+   ]
+  },
+  "pt": {
+   "slug": "abrir-arquivo-lbrn2-online",
+   "title": "Abrir arquivo .lbrn2 online – visualizador LightBurn grátis, sem instalar",
+   "desc": "Veja um arquivo LightBurn .lbrn2 ou .lbrn no navegador sem o LightBurn: o desenho, o tamanho, as camadas e a prévia salva. Grátis, nada é enviado.",
+   "h1": "Abrir arquivo .lbrn2 sem o LightBurn",
+   "lead": "Só quer ver o que há num arquivo .lbrn2 ou .lbrn antes de comprar o LightBurn, ou num computador sem ele? Solte-o aqui: você vê o desenho no tamanho real, a lista de camadas nas cores do LightBurn e a prévia salva pelo LightBurn.",
+   "steps": [
+    "Solte o arquivo no quadro acima (Windows, Mac, Linux, Chromebook e tablets).",
+    "Leia o tamanho em milímetros e as camadas sob o nome do arquivo.",
+    "Para usar o desenho em outro programa, baixe em SVG, DXF, PDF, PNG ou JPG."
+   ]
+  }
+ }
+}

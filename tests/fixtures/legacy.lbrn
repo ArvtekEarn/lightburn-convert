@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-written legacy .lbrn test project (CC0, lightburn-convert). Origin top-right machine: MirrorX and MirrorY. -->
+<LightBurnProject AppVersion="0.9.16" FormatVersion="0" MaterialHeight="0" MirrorX="True" MirrorY="True">
+    <CutSetting type="Cut">
+        <index Value="2"/>
+        <name Value="C02"/>
+    </CutSetting>
+    <Shape Type="Path" CutIndex="2">
+        <XForm>1 0 0 1 0 0</XForm>
+        <V vx="10" vy="10" c0x="1" c0y="0" c1x="1" c1y="0"/>
+        <V vx="20" vy="10" c0x="20" c0y="15" c1x="1" c1y="0"/>
+        <V vx="30" vy="20" c0x="1" c0y="0" c1x="30" c1y="15"/>
+        <P T="L" p0="0" p1="1"/>
+        <P T="B" p0="1" p1="2"/>
+    </Shape>
+    <Shape Type="Text" CutIndex="2" Font="Arial,-1,100,5,50,0,0,0,0,0" Str="old" H="10" LS="0" LnS="0" Ah="0" Av="0" Weld="1">
+        <XForm>1 0 0 1 5 5</XForm>
+    </Shape>
+</LightBurnProject>

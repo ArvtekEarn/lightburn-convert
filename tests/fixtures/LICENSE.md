@@ -1,0 +1,1 @@
+features.lbrn2 and legacy.lbrn are hand-written test projects made for this repo (CC0). Public LightBurn files used in the wider tests are listed in ../corpus.txt and downloaded at test time, not stored here.

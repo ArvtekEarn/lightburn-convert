@@ -1,0 +1,4 @@
+# Corpus files whose saved thumbnail does not show what the file contains (checked by eye, 8 Dec 2026):
+d46754f8_origin-top-right.lbrn2      synthetic test file (Nestbolt): shapes edited after the thumbnail was saved
+9420d61c_459a2e62-keychain_template_backup.lbrn2   thumbnail is of another design (backup file)
+cb7675f0_str500_1.2_lid1.lbrn2       a 0 × 0 mm rectangle far from the design widens the thumbnail; we do not draw it
